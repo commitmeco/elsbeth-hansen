@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Digital DNA — Elsbeth Hanson (LinkedIn Presence)</title>
+  <meta name="theme-color" content="#0b0b10" />
+  <meta name="description" content="Interactive Digital DNA plan for Elsbeth Hanson to show up online without a website: LinkedIn optimization, content strategy, discoverability, and conversion path." />
+  <style>
+    :root{ --magenta:#ff00e5; --green:#a8ff00; --blue:#00e5ff; --black:#0b0b10; --card:rgba(255,255,255,.06); --border:rgba(255,255,255,.12); --muted:#b8c1cc; --text:#fff; --warn:#ffc400; --danger:#ff4d4f; }
+    html,body{height:100%}
+    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,"Helvetica Neue",Arial;color:var(--text);background:var(--black);
+      background-image:radial-gradient(1200px 600px at 10% -10%, rgba(255,0,229,.12), transparent 40%),radial-gradient(1000px 500px at 100% 10%, rgba(0,229,255,.10), transparent 45%),radial-gradient(900px 480px at 50% 120%, rgba(168,255,0,.07), transparent 50%);
+    }
+    .container{max-width:1120px;margin:0 auto;padding:24px}
+    a{color:var(--blue)} a:focus{outline:3px solid var(--blue);outline-offset:2px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 16px;border-radius:12px;border:1px solid var(--border);background:rgba(255,255,255,.10);color:var(--text);text-decoration:none;font-weight:700;font-size:14px}
+    .btn:hover{background:rgba(255,255,255,.16)}
+    .btn.primary{background:linear-gradient(90deg,var(--magenta),var(--blue));border:none}
+    .btn.primary:hover{filter:brightness(1.05)}
+    .chip{display:inline-flex;align-items:center;gap:8px;padding:6px 10px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.06);font-size:12px;color:#e5e7eb}
+    .grid{display:grid;gap:16px}
+    .g-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .g-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .g-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+    @media (max-width:960px){.g-2,.g-3,.g-4{grid-template-columns:1fr}}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+    .section{padding:24px 0;border-bottom:1px solid var(--border)}
+    .section h2{margin:0 0 8px;font-size:20px;color:var(--green)}
+    .muted{margin:0 0 12px;color:var(--muted);font-size:14px}
+    .pill{display:inline-block;padding:4px 10px;border-radius:999px;font-size:12px;border:1px solid}
+    .pill.warn{background:rgba(255,196,0,.12);color:var(--warn);border-color:rgba(255,196,0,.35)}
+    .pill.info{background:rgba(0,229,255,.12);color:var(--blue);border-color:rgba(0,229,255,.35)}
+
+    /* HERO */
+    .hero{position:relative;border-bottom:1px solid var(--border);background:linear-gradient(135deg,#0b0b10,#141a20)}
+    .hero .inner{display:grid;grid-template-columns:1.6fr .9fr;gap:20px;align-items:center}
+    @media (max-width:960px){.hero .inner{grid-template-columns:1fr}}
+    .eyebrow{letter-spacing:.28em;text-transform:uppercase;color:#a3a3a3;font-size:12px}
+    h1.title{font-size:36px;line-height:1.2;margin:6px 0 10px;font-weight:900;letter-spacing:-.02em}
+    .subtitle{font-size:15px;color:#d1d5db;margin:0 0 14px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+
+    /* GAUGE */
+    .gauge{--val:75;--size:120;--stroke:12;--bg:#1f2937;--col:#00e5ff;position:relative;width:var(--size);height:var(--size)}
+    .gauge::before{content:"";position:absolute;inset:0;border-radius:50%;background:
+      conic-gradient(var(--col) calc(var(--val)*1%), transparent 0),
+      radial-gradient(circle calc(50% - var(--stroke)), transparent 60%, var(--bg) 61%);
+      mask:radial-gradient(circle calc(50% - var(--stroke)), transparent 60%, black 61%);
+    }
+    .gauge .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+    .gauge .value{font-size:24px;font-weight:900}
+    .gauge .label{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+    .g-ctl[contenteditable="true"]{outline:2px dashed transparent}
+    .g-ctl[contenteditable="true"]:focus{outline-color:var(--blue);border-radius:6px}
+
+    /* NAV */
+    .nav{position:sticky;top:0;background:rgba(11,11,16,.9);backdrop-filter:blur(7px);border-bottom:1px solid var(--border);z-index:20;overflow-x:auto;white-space:nowrap}
+    .nav a{color:#d1d5db;text-decoration:none;font-size:14px;margin:0 10px;padding:12px 4px;display:inline-block}
+    .nav a:hover,.nav a.active{color:var(--blue)}
+
+    /* Mobile polish */
+    @media (max-width:600px){
+      .container{padding:16px}
+      h1.title{font-size:clamp(28px,6vw,36px)}
+      .subtitle{font-size:clamp(14px,4vw,16px)}
+      .gauge{--size:110}
+      .chips{overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:8px}
+      .chips::-webkit-scrollbar{display:none}
+      .btn{width:100%;min-height:44px}
+      .nav a{padding:14px 6px}
+    }
+  </style>
+</head>
+<body>
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container" style="padding-top:24px;padding-bottom:16px">
+      <div class="inner">
+        <div>
+          <p class="eyebrow">Digital DNA Plan</p>
+          <h1 class="title">Elsbeth Hanson — <span style="color:var(--blue)">Showing Up Online</span></h1>
+          <p class="subtitle">A LinkedIn‑first strategy to build authority, attract opportunities, and convert without a website. Update the numbers inline and share as a client‑ready artifact.</p>
+
+          <div class="chips" role="list" aria-label="Key metrics">
+            <span class="chip" role="listitem">Readiness <strong class="g-ctl" id="readinessVal" contenteditable="true">75</strong>/100</span>
+            <span class="chip" role="listitem">Followers <strong class="g-ctl" contenteditable="true">—</strong></span>
+            <span class="chip" role="listitem">Posting / wk <strong class="g-ctl" contenteditable="true">—</strong></span>
+            <span class="chip" role="listitem">Newsletter <strong class="g-ctl" contenteditable="true">Not enabled</strong></span>
+            <span class="chip" role="listitem">Bookings <strong class="g-ctl" contenteditable="true">via Calendly</strong></span>
+          </div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+            <a class="btn primary" href="https://www.commitme.co/book" target="_blank" rel="noreferrer noopener">Book a Decode Call</a>
+            <a class="btn" href="https://www.linkedin.com/in/elsbethhanson/" target="_blank" rel="noreferrer noopener">Open LinkedIn</a>
+            <button class="btn" onclick="window.print()">Export PDF</button>
+          </div>
+
+          <p class="muted" style="margin-top:10px">Report generated for <strong>linkedin.com/in/elsbethhanson</strong></p>
+        </div>
+        <div style="display:flex;justify-content:center">
+          <div class="gauge" id="readinessGauge" style="--val:75;--col:var(--blue)">
+            <div class="center">
+              <div class="value" id="readinessDisplay">75</div>
+              <div class="label">Readiness</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="nav">
+      <div class="container">
+        <a href="#profile">Profile</a>
+        <a href="#content">Content</a>
+        <a href="#discover">Discoverability</a>
+        <a href="#convert">Conversion</a>
+        <a href="#plan">90‑Day Plan</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- PROFILE -->
+    <section class="section" id="profile" aria-labelledby="profile-title">
+      <h2 id="profile-title">LinkedIn Profile Optimization</h2>
+      <p class="muted">Turn the profile into a landing page substitute that answers <em>who you help</em>, <em>what outcome</em>, and <em>how to start</em>.</p>
+      <div class="grid g-2">
+        <div class="card">
+          <strong>Headline & Banner</strong>
+          <ul>
+            <li>Headline formula: <em>Role/Strength</em> → <em>Audience</em> → <em>Outcome</em>.</li>
+            <li>Banner: add 3 proof points (logos, metrics, promise) + CTA button “Book a call”.</li>
+            <li>Turn on <strong>Creator Mode</strong>; set 5 topic hashtags.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>About, Featured & Services</strong>
+          <ul>
+            <li>About: 3‑part story → problem, approach, results; end with a single CTA.</li>
+            <li>Featured: pin a 60‑sec intro Reel, 1‑pager PDF, and a client result post.</li>
+            <li>Services: enable, list offers + average engagement.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTENT -->
+    <section class="section" id="content" aria-labelledby="content-title">
+      <h2 id="content-title">Content Engine</h2>
+      <p class="muted">Post consistently with clear pillars and repeatable formats. Aim for 3–4 posts/week.</p>
+      <div class="grid g-3">
+        <div class="card">
+          <strong>Content Pillars</strong>
+          <ul>
+            <li>Pillar 1 — <span class="g-ctl" contenteditable="true">Expertise</span></li>
+            <li>Pillar 2 — <span class="g-ctl" contenteditable="true">Behind‑the‑scenes</span></li>
+            <li>Pillar 3 — <span class="g-ctl" contenteditable="true">Client outcomes</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Weekly Formats</strong>
+          <ul>
+            <li>Mon — 5‑tip carousel or text post</li>
+            <li>Wed — 60‑sec “how I do X” video</li>
+            <li>Fri — client win / case snippet</li>
+            <li>Sun — opinion / trend take</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Newsletter & Articles</strong>
+          <ul>
+            <li>Enable a <strong>LinkedIn Newsletter</strong> (bi‑weekly) → repurpose posts.</li>
+            <li>Quarterly long‑form article that ladders to offers.</li>
+            <li>Use <strong>Featured</strong> to drive to the latest issue.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- DISCOVERABILITY -->
+    <section class="section" id="discover" aria-labelledby="discover-title">
+      <h2 id="discover-title">Discoverability (No Website Needed)</h2>
+      <p class="muted">Make it easy to find you via LinkedIn SEO and a simple off‑platform hub.</p>
+      <div class="grid g-2">
+        <div class="card">
+          <strong>LinkedIn SEO</strong>
+          <ul>
+            <li>Weave keywords into <em>Headline</em>, <em>About</em>, <em>Experience</em>, and <em>Skills</em>.</li>
+            <li>Add location & industry; keep contact preferences public.</li>
+            <li>Get 5–10 <strong>Recommendations</strong> with problem → solution → result structure.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Link‑in‑Bio Hub</strong>
+          <ul>
+            <li>Create a free hub (Linktree/Bio.link/Notion) with: About • Services • Case Studies • Book a Call • Newsletter.</li>
+            <li>Point the LinkedIn <strong>Custom Button</strong> to this hub; add UTM tags.</li>
+            <li>Optional lead magnet: 1‑pager PDF; capture email via Google Form + Sheets.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONVERSION -->
+    <section class="section" id="convert" aria-labelledby="convert-title">
+      <h2 id="convert-title">Conversion Path (Without a Website)</h2>
+      <p class="muted">Use simple tools to book and measure.</p>
+      <div class="grid g-3">
+        <div class="card">
+          <strong>Booking</strong>
+          <ul>
+            <li>Calendly (free) → 20‑min intro call; embed link in Custom Button & Featured.</li>
+            <li>Auto‑confirmations + pre‑call questionnaire.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Proof & Offers</strong>
+          <ul>
+            <li>Pin 3 case snippets in Featured (before/after metric).</li>
+            <li>Define 2 offers: <em>Diagnostic</em> & <em>Deep‑Dive</em>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <strong>Tracking</strong>
+          <ul>
+            <li>UTM tags on Custom Button + Featured links.</li>
+            <li>Monthly review: profile views, DMs, bookings.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 90-DAY PLAN -->
+    <section class="section" id="plan" aria-labelledby="plan-title">
+      <h2 id="plan-title">90‑Day Domination Plan</h2>
+      <div class="grid g-3">
+        <div class="card">
+          <strong>Days 1–30 — Foundation</strong>
+          <ul>
+            <li>Ship new Headline, Banner, About, Featured, Services.</li>
+            <li>Enable Creator Mode + Custom Button → Calendly/Hub.</li>
+            <li>Collect 5 recommendations; post 3×/week.</li>
+          </ul
